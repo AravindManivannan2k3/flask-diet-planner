@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Foods</title>
+</head>
+<body>
+
+<h1>Food Database</h1>
+
+<table border="1">
+
+<tr>
+    <th>Food</th>
+    <th>Calories</th>
+    <th>Protein</th>
+    <th>Carbs</th>
+    <th>Fats</th>
+    <th>Meal Type</th>
+</tr>
+
+{% for food in foods %}
+<tr>
+    <td>{{ food.food_name }}</td>
+    <td>{{ food.calories }}</td>
+    <td>{{ food.protein }}</td>
+    <td>{{ food.carbs }}</td>
+    <td>{{ food.fats }}</td>
+    <td>{{ food.meal_type }}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+</body>
+</html>

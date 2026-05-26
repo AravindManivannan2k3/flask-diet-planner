@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Diet Planner</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<h1>AI Diet Meal Planner</h1>
+
+<form action="/generate-plan" method="POST">
+
+<label>Age</label>
+<input type="number" name="age" required>
+
+<label>Sex</label>
+<select name="sex">
+<option>Male</option>
+<option>Female</option>
+</select>
+
+<label>Current Weight (kg)</label>
+<input type="number" step="0.1" name="weight" required>
+
+<label>Target Weight (kg)</label>
+<input type="number" step="0.1" name="target_weight" required>
+
+<button type="submit">Generate Weekly Meal Plan</button>
+
+</form>
+
+<br>
+
+<a href="/foods">View Foods</a>
+<br>
+<a href="/add-food">Add Food</a>
+
+</body>
+</html>

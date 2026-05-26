@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Weekly Meal Plan</title>
+</head>
+<body>
+
+<h1>Weekly Meal Plan</h1>
+
+<h2>Goal: {{ goal }}</h2>
+<h3>Target Calories: {{ target_calories }} kcal/day</h3>
+
+<table border="1">
+
+<tr>
+    <th>Day</th>
+    <th>Breakfast</th>
+    <th>Lunch</th>
+    <th>Dinner</th>
+    <th>Total Calories</th>
+</tr>
+
+{% for day in weekly_plan %}
+<tr>
+    <td>{{ day.day }}</td>
+    <td>{{ day.breakfast }}</td>
+    <td>{{ day.lunch }}</td>
+    <td>{{ day.dinner }}</td>
+    <td>{{ day.calories }}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+</body>
+</html>
